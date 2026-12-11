@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T15:07:45.397240+00:00",
+  "last_updated": "2026-12-11T16:08:42.052375+00:00",
   "scrape_status": {
     "iesco": "success",
     "nepra_fca": "failed",
@@ -94,7 +94,7 @@
     "iesco": {
       "source": "iesco_website",
       "sro": "unknown",
-      "scraped_at": "2026-12-10T15:07:47.099192+00:00",
+      "scraped_at": "2026-12-11T16:08:44.533064+00:00",
       "raw_tables": [
         [
           [
@@ -665,7 +665,7 @@
       "source": "nepra_lesco_page",
       "disco": "LESCO",
       "recent_pdfs": [],
-      "scraped_at": "2026-12-10T15:07:49.209857+00:00",
+      "scraped_at": "2026-12-11T16:08:46.661214+00:00",
       "url": "https://nepra.org.pk/tariff/Distribution%20LESCO.php"
     }
   }
